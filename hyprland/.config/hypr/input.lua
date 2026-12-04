@@ -6,6 +6,8 @@ hl.config({
   input = {
     -- Slow the mouse a little (default: 0; range -1.0 to 1.0).
     sensitivity = -0.2,
+    -- Invert mouse wheel scroll (content moves with the gesture).
+    natural_scroll = true,
   },
 })
 
